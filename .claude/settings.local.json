@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__9366c457-094a-4e2d-8b03-c0937e919ff3__scenarios_get",
+      "mcp__9366c457-094a-4e2d-8b03-c0937e919ff3__s5310745_liste_comptes_bancaires_pennylane",
+      "mcp__9366c457-094a-4e2d-8b03-c0937e919ff3__s5376060_pennylane_api_v_2_pagine",
+      "mcp__9366c457-094a-4e2d-8b03-c0937e919ff3__s5310760_tx_bnp_mars_2026",
+      "Bash(npm install *)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue; Test-Path \"C:\\\\Program Files\\\\nodejs\\\\node.exe\"; Test-Path \"$env:APPDATA\\\\nvm\\\\nvm.exe\"; ls \"C:\\\\Program Files\\\\nodejs\\\\\" -ErrorAction SilentlyContinue | Select-Object -First 5)"
+    ]
+  }
+}
